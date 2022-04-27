@@ -3,7 +3,7 @@
 * `next`: used for next-releases, also accessible via npm. This releases are automatic created with every merged PR into `next`
 
 # How to contribute
-Create a branch of `next`. Feed your changes back to `next` via a pull request once you are done.
+Create a branch of `next`. Squash-merge your changes back to `next` via a pull request once you are done.
 
 # How to create and publish a release
 * Create a PR with a request to merge `next` into `main`.
