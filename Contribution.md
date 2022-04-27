@@ -1,6 +1,6 @@
 # Branches setup
-`main`: used for the regular public releases according to semantic releases.
-`next`: used for next-releases, also accessible via npm. This releases are automatic created with every merged PR into `next`
+* `main`: used for the regular public releases according to semantic releases.
+* `next`: used for next-releases, also accessible via npm. This releases are automatic created with every merged PR into `next`
 
 # How to contribute
 Create a branch of `next`. Feed your changes back to `next` via a pull request once you are done.
