@@ -7,5 +7,5 @@ Create a branch of `next`. Squash-merge your changes back to `next` via a pull r
 
 # How to create and publish a release
 * Create a PR with a request to merge `next` into `main`.
-* Merge `next` into `main`. ATTENTION: Make sure you don't use squash-merge, otherwise `main` and `next` will go off track. Use the regular merge instead.
+* Merge `next` into `main`. ATTENTION: Make sure you use "create a merge commit" and don't use squash-merge, otherwise `main` and `next` will go off track. Use the regular merge instead.
 * Manually start the release action for the `main` branch via GitHub UI
